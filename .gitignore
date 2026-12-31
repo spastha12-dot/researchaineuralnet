@@ -2,6 +2,6 @@
 !*/
 !.gitignore
 !README.md
-!svmfinal.ipynb
-!knnfinal.ipynb
-!titanic.csv
+!neuralnetwork.ipynb
+!fashion-mnist_train.csv
+!fashion-mnist_test.csv
