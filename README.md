@@ -1,0 +1,2 @@
+# researchaineuralnet
+Neural network implementation
