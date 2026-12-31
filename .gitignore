@@ -1,0 +1,7 @@
+*
+!*/
+!.gitignore
+!README.md
+!svmfinal.ipynb
+!knnfinal.ipynb
+!titanic.csv
